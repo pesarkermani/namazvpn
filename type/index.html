@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ساب‌ها بر اساس پروتکل</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { font: 1rem/1.8 system-ui, sans-serif; margin: 0; background: #0f172a; color: #f1f5f9; }
+  main { max-width: 52rem; margin: auto; padding: 2rem 1rem; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+  h1 { margin: 0; }
+  p, code { color: #cbd5e1; }
+  ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .75rem; list-style: none; padding: 0; }
+  li { display: flex; flex-direction: column; gap: .75rem; padding: .75rem 1rem; border-radius: .75rem; background: #1e293b; border: 1px solid #475569; }
+  .protocol-name { display: flex; justify-content: space-between; gap: .5rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  a, button { padding: .3rem .7rem; border-radius: .5rem; border: 1px solid #64748b; background: #243b55; color: #f1f5f9; font: inherit; text-decoration: none; cursor: pointer; }
+  a:hover, button:hover { background: #334e68; }
+  :focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
+  #copy-status { color: #bae6fd; min-height: 1.7em; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>ساب‌ها بر اساس پروتکل</h1>
+    <a href="en/" lang="en">English</a>
+  </header>
+  <p>ساب هر پروتکل را باز کن یا لینک آن را برای واردکردن در برنامهٔ کلاینت کپی کن.</p>
+  <ul>
+        <li>
+          <span class="protocol-name">Hysteria 2 <code>hy2</code></span>
+          <div class="actions">
+            <a href="hy2">باز کردن</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/type/hy2" aria-label="کپی لینک ساب Hysteria 2">کپی لینک</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Shadowsocks <code>ss</code></span>
+          <div class="actions">
+            <a href="ss">باز کردن</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/type/ss" aria-label="کپی لینک ساب Shadowsocks">کپی لینک</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">SOCKS <code>socks</code></span>
+          <div class="actions">
+            <a href="socks">باز کردن</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/type/socks" aria-label="کپی لینک ساب SOCKS">کپی لینک</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Trojan <code>trojan</code></span>
+          <div class="actions">
+            <a href="trojan">باز کردن</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/type/trojan" aria-label="کپی لینک ساب Trojan">کپی لینک</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">VLESS <code>vless</code></span>
+          <div class="actions">
+            <a href="vless">باز کردن</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/type/vless" aria-label="کپی لینک ساب VLESS">کپی لینک</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">VMess <code>vmess</code></span>
+          <div class="actions">
+            <a href="vmess">باز کردن</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/type/vmess" aria-label="کپی لینک ساب VMess">کپی لینک</button>
+          </div>
+        </li></ul>
+  <p id="copy-status" role="status" aria-live="polite"></p>
+</main>
+<script>
+  const copyStatus = document.getElementById('copy-status');
+  for (const button of document.querySelectorAll('button[data-copy]')) {
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy);
+        copyStatus.textContent = "لینک کپی شد";
+      } catch {
+        copyStatus.textContent = "کپی خودکار انجام نشد؛ آدرس را از روی لینک کپی کن";
+      }
+    });
+  }
+</script>
+</body>
+</html>

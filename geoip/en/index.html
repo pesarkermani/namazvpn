@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Country-based Subscriptions</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { font: 1rem/1.8 system-ui, sans-serif; margin: 0; background: #0f172a; color: #f1f5f9; }
+  main { max-width: 52rem; margin: auto; padding: 2rem 1rem; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+  h1 { margin: 0; }
+  p { color: #cbd5e1; }
+  ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .75rem; list-style: none; padding: 0; }
+  li { display: flex; flex-direction: column; gap: .75rem; padding: .75rem 1rem; border-radius: .75rem; background: #1e293b; border: 1px solid #475569; }
+  .country-name { display: flex; justify-content: space-between; gap: .5rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  a, button { padding: .3rem .7rem; border-radius: .5rem; border: 1px solid #64748b; background: #243b55; color: #f1f5f9; font: inherit; text-decoration: none; cursor: pointer; }
+  a:hover, button:hover { background: #334e68; }
+  bdi { font: .9rem ui-monospace, monospace; color: #cbd5e1; }
+  :focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
+  #copy-status { color: #bae6fd; min-height: 1.7em; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Country-based Subscriptions</h1>
+    <a href="../" lang="fa">فارسی</a>
+  </header>
+  <p>Open a country subscription or copy its link into your client app.</p>
+  <ul>
+        <li>
+          <span class="country-name">Albania <bdi>AL</bdi></span>
+          <div class="actions">
+            <a href="../al">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/al" aria-label="Copy Albania subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Armenia <bdi>AM</bdi></span>
+          <div class="actions">
+            <a href="../am">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/am" aria-label="Copy Armenia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Australia <bdi>AU</bdi></span>
+          <div class="actions">
+            <a href="../au">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/au" aria-label="Copy Australia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Austria <bdi>AT</bdi></span>
+          <div class="actions">
+            <a href="../at">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/at" aria-label="Copy Austria subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Azerbaijan <bdi>AZ</bdi></span>
+          <div class="actions">
+            <a href="../az">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/az" aria-label="Copy Azerbaijan subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Belgium <bdi>BE</bdi></span>
+          <div class="actions">
+            <a href="../be">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/be" aria-label="Copy Belgium subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Bulgaria <bdi>BG</bdi></span>
+          <div class="actions">
+            <a href="../bg">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/bg" aria-label="Copy Bulgaria subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Canada <bdi>CA</bdi></span>
+          <div class="actions">
+            <a href="../ca">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ca" aria-label="Copy Canada subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Chile <bdi>CL</bdi></span>
+          <div class="actions">
+            <a href="../cl">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/cl" aria-label="Copy Chile subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">China <bdi>CN</bdi></span>
+          <div class="actions">
+            <a href="../cn">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/cn" aria-label="Copy China subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Croatia <bdi>HR</bdi></span>
+          <div class="actions">
+            <a href="../hr">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/hr" aria-label="Copy Croatia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Cyprus <bdi>CY</bdi></span>
+          <div class="actions">
+            <a href="../cy">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/cy" aria-label="Copy Cyprus subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Czechia <bdi>CZ</bdi></span>
+          <div class="actions">
+            <a href="../cz">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/cz" aria-label="Copy Czechia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Denmark <bdi>DK</bdi></span>
+          <div class="actions">
+            <a href="../dk">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/dk" aria-label="Copy Denmark subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Egypt <bdi>EG</bdi></span>
+          <div class="actions">
+            <a href="../eg">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/eg" aria-label="Copy Egypt subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Estonia <bdi>EE</bdi></span>
+          <div class="actions">
+            <a href="../ee">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ee" aria-label="Copy Estonia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Finland <bdi>FI</bdi></span>
+          <div class="actions">
+            <a href="../fi">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/fi" aria-label="Copy Finland subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">France <bdi>FR</bdi></span>
+          <div class="actions">
+            <a href="../fr">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/fr" aria-label="Copy France subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Georgia <bdi>GE</bdi></span>
+          <div class="actions">
+            <a href="../ge">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ge" aria-label="Copy Georgia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Germany <bdi>DE</bdi></span>
+          <div class="actions">
+            <a href="../de">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/de" aria-label="Copy Germany subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Hong Kong <bdi>HK</bdi></span>
+          <div class="actions">
+            <a href="../hk">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/hk" aria-label="Copy Hong Kong subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Hungary <bdi>HU</bdi></span>
+          <div class="actions">
+            <a href="../hu">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/hu" aria-label="Copy Hungary subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">India <bdi>IN</bdi></span>
+          <div class="actions">
+            <a href="../in">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/in" aria-label="Copy India subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Indonesia <bdi>ID</bdi></span>
+          <div class="actions">
+            <a href="../id">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/id" aria-label="Copy Indonesia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Iran <bdi>IR</bdi></span>
+          <div class="actions">
+            <a href="../ir">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ir" aria-label="Copy Iran subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Ireland <bdi>IE</bdi></span>
+          <div class="actions">
+            <a href="../ie">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ie" aria-label="Copy Ireland subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Israel <bdi>IL</bdi></span>
+          <div class="actions">
+            <a href="../il">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/il" aria-label="Copy Israel subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Italy <bdi>IT</bdi></span>
+          <div class="actions">
+            <a href="../it">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/it" aria-label="Copy Italy subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Japan <bdi>JP</bdi></span>
+          <div class="actions">
+            <a href="../jp">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/jp" aria-label="Copy Japan subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Kazakhstan <bdi>KZ</bdi></span>
+          <div class="actions">
+            <a href="../kz">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/kz" aria-label="Copy Kazakhstan subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Latvia <bdi>LV</bdi></span>
+          <div class="actions">
+            <a href="../lv">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/lv" aria-label="Copy Latvia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Lithuania <bdi>LT</bdi></span>
+          <div class="actions">
+            <a href="../lt">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/lt" aria-label="Copy Lithuania subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Luxembourg <bdi>LU</bdi></span>
+          <div class="actions">
+            <a href="../lu">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/lu" aria-label="Copy Luxembourg subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Malaysia <bdi>MY</bdi></span>
+          <div class="actions">
+            <a href="../my">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/my" aria-label="Copy Malaysia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Mexico <bdi>MX</bdi></span>
+          <div class="actions">
+            <a href="../mx">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/mx" aria-label="Copy Mexico subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Moldova <bdi>MD</bdi></span>
+          <div class="actions">
+            <a href="../md">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/md" aria-label="Copy Moldova subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Netherlands <bdi>NL</bdi></span>
+          <div class="actions">
+            <a href="../nl">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/nl" aria-label="Copy Netherlands subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Nigeria <bdi>NG</bdi></span>
+          <div class="actions">
+            <a href="../ng">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ng" aria-label="Copy Nigeria subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Norway <bdi>NO</bdi></span>
+          <div class="actions">
+            <a href="../no">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/no" aria-label="Copy Norway subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Oman <bdi>OM</bdi></span>
+          <div class="actions">
+            <a href="../om">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/om" aria-label="Copy Oman subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Pakistan <bdi>PK</bdi></span>
+          <div class="actions">
+            <a href="../pk">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/pk" aria-label="Copy Pakistan subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Philippines <bdi>PH</bdi></span>
+          <div class="actions">
+            <a href="../ph">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ph" aria-label="Copy Philippines subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Poland <bdi>PL</bdi></span>
+          <div class="actions">
+            <a href="../pl">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/pl" aria-label="Copy Poland subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Romania <bdi>RO</bdi></span>
+          <div class="actions">
+            <a href="../ro">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ro" aria-label="Copy Romania subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Russia <bdi>RU</bdi></span>
+          <div class="actions">
+            <a href="../ru">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ru" aria-label="Copy Russia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Serbia <bdi>RS</bdi></span>
+          <div class="actions">
+            <a href="../rs">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/rs" aria-label="Copy Serbia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Seychelles <bdi>SC</bdi></span>
+          <div class="actions">
+            <a href="../sc">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/sc" aria-label="Copy Seychelles subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Singapore <bdi>SG</bdi></span>
+          <div class="actions">
+            <a href="../sg">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/sg" aria-label="Copy Singapore subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Slovakia <bdi>SK</bdi></span>
+          <div class="actions">
+            <a href="../sk">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/sk" aria-label="Copy Slovakia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Slovenia <bdi>SI</bdi></span>
+          <div class="actions">
+            <a href="../si">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/si" aria-label="Copy Slovenia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">South Africa <bdi>ZA</bdi></span>
+          <div class="actions">
+            <a href="../za">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/za" aria-label="Copy South Africa subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">South Korea <bdi>KR</bdi></span>
+          <div class="actions">
+            <a href="../kr">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/kr" aria-label="Copy South Korea subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Spain <bdi>ES</bdi></span>
+          <div class="actions">
+            <a href="../es">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/es" aria-label="Copy Spain subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Sri Lanka <bdi>LK</bdi></span>
+          <div class="actions">
+            <a href="../lk">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/lk" aria-label="Copy Sri Lanka subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Sweden <bdi>SE</bdi></span>
+          <div class="actions">
+            <a href="../se">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/se" aria-label="Copy Sweden subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Switzerland <bdi>CH</bdi></span>
+          <div class="actions">
+            <a href="../ch">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ch" aria-label="Copy Switzerland subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Taiwan <bdi>TW</bdi></span>
+          <div class="actions">
+            <a href="../tw">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/tw" aria-label="Copy Taiwan subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Thailand <bdi>TH</bdi></span>
+          <div class="actions">
+            <a href="../th">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/th" aria-label="Copy Thailand subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Türkiye <bdi>TR</bdi></span>
+          <div class="actions">
+            <a href="../tr">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/tr" aria-label="Copy Türkiye subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Ukraine <bdi>UA</bdi></span>
+          <div class="actions">
+            <a href="../ua">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ua" aria-label="Copy Ukraine subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">United Arab Emirates <bdi>AE</bdi></span>
+          <div class="actions">
+            <a href="../ae">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/ae" aria-label="Copy United Arab Emirates subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">United Kingdom <bdi>GB</bdi></span>
+          <div class="actions">
+            <a href="../gb">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/gb" aria-label="Copy United Kingdom subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">United States <bdi>US</bdi></span>
+          <div class="actions">
+            <a href="../us">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/us" aria-label="Copy United States subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="country-name">Vietnam <bdi>VN</bdi></span>
+          <div class="actions">
+            <a href="../vn">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn-guide-mirror/geoip/vn" aria-label="Copy Vietnam subscription link">Copy link</button>
+          </div>
+        </li></ul>
+  <p id="copy-status" role="status" aria-live="polite"></p>
+</main>
+<script>
+  const copyStatus = document.getElementById('copy-status');
+  for (const button of document.querySelectorAll('button[data-copy]')) {
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy);
+        copyStatus.textContent = "Link copied";
+      } catch {
+        copyStatus.textContent = "Could not copy automatically — copy the address from the link instead";
+      }
+    });
+  }
+</script>
+</body>
+</html>
