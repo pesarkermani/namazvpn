@@ -8,7 +8,7 @@ https://guide.namazvpn.workers.dev/
 
 ## Client URLs (paste into your VPN app)
 
-Base: `https://pesarkermani.github.io/namazvpn-guide-mirror/`
+Base: `https://pesarkermani.github.io/namazvpn/`
 
 - Main: `…/sub`
 - Gemini: `…/gemini`
@@ -20,4 +20,4 @@ Base: `https://pesarkermani.github.io/namazvpn-guide-mirror/`
 
 Fallback CDN (same files, served by jsDelivr from this repo):
 
-- `https://cdn.jsdelivr.net/gh/pesarkermani/namazvpn-guide-mirror@main/sub`
+- `https://cdn.jsdelivr.net/gh/pesarkermani/namazvpn@main/sub`
