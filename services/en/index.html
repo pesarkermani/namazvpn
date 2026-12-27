@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service-based Subscriptions</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { font: 1rem/1.8 system-ui, sans-serif; margin: 0; background: #0f172a; color: #f1f5f9; }
+  main { max-width: 52rem; margin: auto; padding: 2rem 1rem; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+  h1 { margin: 0; }
+  p, code { color: #cbd5e1; }
+  ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .75rem; list-style: none; padding: 0; }
+  li { display: flex; flex-direction: column; gap: .75rem; padding: .75rem 1rem; border-radius: .75rem; background: #1e293b; border: 1px solid #475569; }
+  .protocol-name { display: flex; justify-content: space-between; gap: .5rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  a, button { padding: .3rem .7rem; border-radius: .5rem; border: 1px solid #64748b; background: #243b55; color: #f1f5f9; font: inherit; text-decoration: none; cursor: pointer; }
+  a:hover, button:hover { background: #334e68; }
+  :focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
+  #copy-status { color: #bae6fd; min-height: 1.7em; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Service-based Subscriptions</h1>
+    <a href="../" lang="fa">فارسی</a>
+  </header>
+  <p>Open a service subscription or copy its link into your client app.</p>
+  <ul>
+        <li>
+          <span class="protocol-name">Gemini <code>gemini</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/gemini">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/gemini" aria-label="Copy Gemini subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Grok <code>grok</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/grok">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/grok" aria-label="Copy Grok subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">YouTube <code>youtube</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/youtube">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/youtube" aria-label="Copy YouTube subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">ChatGPT <code>chatgpt</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/chatgpt">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/chatgpt" aria-label="Copy ChatGPT subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Claude <code>claude</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/claude">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/claude" aria-label="Copy Claude subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Copilot <code>copilot</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/copilot">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/copilot" aria-label="Copy Copilot subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Netflix <code>netflix</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/netflix">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/netflix" aria-label="Copy Netflix subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Spotify <code>spotify</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/spotify">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/spotify" aria-label="Copy Spotify subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Prime Video <code>primevideo</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/primevideo">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/primevideo" aria-label="Copy Prime Video subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">TikTok <code>tiktok</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/tiktok">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/tiktok" aria-label="Copy TikTok subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Muse <code>muse</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/muse">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/muse" aria-label="Copy Muse subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Google Search <code>google</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/google">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/google" aria-label="Copy Google Search subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Wikipedia <code>wikipedia</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/wikipedia">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/wikipedia" aria-label="Copy Wikipedia subscription link">Copy link</button>
+          </div>
+        </li>
+
+        <li>
+          <span class="protocol-name">Steam <code>steam</code></span>
+          <div class="actions">
+            <a href="https://pesarkermani.github.io/namazvpn/steam">Open</a>
+            <button type="button" data-copy="https://pesarkermani.github.io/namazvpn/steam" aria-label="Copy Steam subscription link">Copy link</button>
+          </div>
+        </li></ul>
+  <p id="copy-status" role="status" aria-live="polite"></p>
+</main>
+<script>
+  const copyStatus = document.getElementById('copy-status');
+  for (const button of document.querySelectorAll('button[data-copy]')) {
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy);
+        copyStatus.textContent = "Link copied";
+      } catch {
+        copyStatus.textContent = "Could not copy automatically — copy the address from the link instead";
+      }
+    });
+  }
+</script>
+</body>
+</html>
